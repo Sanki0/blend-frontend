@@ -1,580 +1,131 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blend — Where brands meet human &amp; AI creators</title>
-  <meta name="description"
-    content="The platform that connects companies with creators for authentic and viral UGC campaigns. Choose human creators for fidelity or AI avatars for virality." />
-
-  <!-- Open Graph (for sharing while validating the idea) -->
-  <meta property="og:title" content="Blend — Where brands meet human & AI creators" />
-  <meta property="og:description" content="Connect companies with creators for authentic and viral UGC campaigns." />
-  <meta property="og:type" content="website" />
-
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
-
-  <!-- Tailwind via CDN: zero build step, ideal for GitHub Pages -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: { extend: {} }
-    }
-  </script>
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blend es un espacio para que creadores y empresas desarrollen su marca, planifiquen contenido y creen con ayuda de IA.">
+  <meta property="og:title" content="Blend — Crea con inteligencia. Crece con autenticidad.">
+  <meta property="og:description" content="Un espacio para que creadores y empresas desarrollen su marca y creen con ayuda de IA.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f8f8fb">
+  <title>Blend — Crea con inteligencia. Crece con autenticidad.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%237957f5'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='39' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./site.js"></script>
 </head>
-
-<body class="bg-white text-gray-900 antialiased">
-  <div class="w-full bg-white">
-
-    <!-- Navigation -->
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center py-6">
-        <div class="flex items-center">
-          <span class="text-2xl font-bold text-indigo-600">Blend</span>
-        </div>
-        <div class="hidden md:flex items-center space-x-8">
-          <a href="#features" class="text-gray-600 hover:text-gray-900">Features</a>
-          <a href="#story" class="text-gray-600 hover:text-gray-900">How it works</a>
-          <a href="#how-it-works" class="text-gray-600 hover:text-gray-900">Platform</a>
-        </div>
-        <div class="flex items-center space-x-4">
-          <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-            class="px-4 py-2 text-gray-600 hover:text-gray-900">Login</a>
-          <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-            class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 transition duration-300">Book a
-            demo</a>
-        </div>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="./" aria-label="Blend">Blend<span>.</span></a>
+      <nav class="main-nav" aria-label="Explorar Blend" data-i18n-aria="nav.label">
+        <a href="./para-creadores/" data-i18n="nav.creators">Para creadores</a>
+        <a href="./para-empresas/" data-i18n="nav.companies">Para empresas</a>
+      </nav>
+      <div class="header-actions">
+        <button class="control" type="button" data-language aria-label="Cambiar idioma" data-i18n-aria="controls.language" hidden>EN</button>
+        <button class="control theme-control" type="button" data-theme-toggle aria-label="Cambiar tema" data-i18n-aria="controls.theme" hidden><span aria-hidden="true">◐</span></button>
+        <a class="button button-primary button-small" href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener noreferrer" data-i18n="nav.contact">Agendar conversación</a>
       </div>
-    </nav>
-
-    <!-- Hero -->
-    <div class="relative overflow-hidden bg-white">
-      <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 sm:pt-20 sm:pb-28 text-center">
-        <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-indigo-100 text-indigo-700">
-          Where brands meet human &amp; AI creators
-        </span>
-        <h1 class="mt-6 text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
-          <span class="block">Go viral with AI.</span>
-          <span class="block text-indigo-600">Grow loyal with real creators.</span>
-        </h1>
-        <p class="mt-5 max-w-2xl mx-auto text-lg text-gray-500 sm:text-xl">
-          Launch at the speed of AI avatars to find what resonates, then double down with authentic human
-          creators to build real trust. One platform for the full creator journey.
-        </p>
-        <div class="mt-8 flex flex-col sm:flex-row sm:justify-center gap-3">
-          <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-            class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 md:py-4 md:text-lg md:px-10">
-            Book a call
-          </a>
-          <a href="#story"
-            class="inline-flex items-center justify-center px-8 py-3 border border-gray-300 text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10">
-            See how it works
-          </a>
-        </div>
-      </main>
     </div>
+  </header>
 
-    <!-- Features -->
-    <section id="features" class="py-16 bg-gray-50 overflow-hidden">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center">
-          <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Features</h2>
-          <p class="mt-1 text-4xl font-extrabold text-gray-900 sm:text-5xl sm:tracking-tight">Built for both sides</p>
-          <p class="max-w-xl mt-5 mx-auto text-xl text-gray-500">Whether you run the brand or make the content,
-            Blend has a side for you.</p>
+  <div class="site-notice" data-i18n="site.notice">Presentación del proyecto · Producto en desarrollo</div>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">Un espacio para crear y crecer</span></p>
+          <h1><span data-i18n="hero.line1">Crea con inteligencia.</span> <span class="accent" data-i18n="hero.line2">Crece con autenticidad.</span></h1>
+          <p class="hero-description" data-i18n="hero.text">Un espacio para que creadores y empresas desarrollen su marca, planifiquen contenido y creen con ayuda de IA. Y un lugar para conectar, próximamente.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#empezar"><span data-i18n="hero.start">Elige cómo empezar</span> <span aria-hidden="true">↓</span></a>
+            <a class="button button-text" href="#productos"><span data-i18n="hero.explore">Conoce Blend</span> <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="signature" data-i18n="hero.signature">Tus ideas. Tu voz. Tu siguiente paso.</p>
         </div>
-
-        <!-- Toggle -->
-        <div class="mt-8 flex justify-center">
-          <div class="inline-flex rounded-lg bg-gray-200 p-1" role="tablist">
-            <button id="tab-company" type="button" onclick="showAudience('company')"
-              class="px-5 py-2 text-sm font-medium rounded-md bg-white text-indigo-700 shadow">
-              For companies
-            </button>
-            <button id="tab-creator" type="button" onclick="showAudience('creator')"
-              class="px-5 py-2 text-sm font-medium rounded-md text-gray-600 hover:text-gray-900">
-              For creators
-            </button>
-          </div>
-        </div>
-
-        <!-- Company features -->
-        <div id="features-company" class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
-          <div class="pt-6">
-            <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
-              <div class="-mt-6">
-                <span class="inline-flex items-center justify-center p-3 bg-indigo-500 rounded-md shadow-lg">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 8V4H8" />
-                    <rect width="16" height="12" x="4" y="8" rx="2" />
-                    <path d="M2 14h2" />
-                    <path d="M20 14h2" />
-                    <path d="M15 13v2" />
-                    <path d="M9 13v2" />
-                  </svg>
-                </span>
-                <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">AI Avatars (Virality)</h3>
-                <p class="mt-5 text-base text-gray-500">Generate content with realistic AI avatars that speak, act,
-                  and perform scripted videos in any language.</p>
-                <ul class="mt-5 space-y-3">
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Instant scaling</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Multilingual support</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">A/B testing ready</span></li>
-                </ul>
+        <div>
+          <div class="scene" data-scene aria-hidden="true">
+            <div class="product-preview" data-product-preview>
+              <div class="preview-header"><strong><span class="brand-mark">B</span> Blend <span class="muted">/</span> Studio</strong><span class="badge violet" data-i18n="preview.workspace">Tu espacio</span></div>
+              <div class="preview-body">
+                <div class="preview-sidebar"><span class="accent">▦</span><span>◇</span><span>✎</span><span>▣</span></div>
+                <div class="preview-content">
+                  <p class="preview-eyebrow">Blend Studio</p>
+                  <h2 data-i18n="preview.title">Tu contenido, en un solo lugar</h2>
+                  <p class="preview-subtitle" data-i18n="preview.subtitle">De la primera idea a tu planificación.</p>
+                  <div class="preview-columns">
+                    <div class="preview-column"><span data-i18n="preview.ideas">Ideas</span><div class="preview-card"><i></i><strong data-i18n="preview.idea">Una nueva idea</strong><small data-i18n="preview.ideaDetail">Encuentra tu enfoque</small></div></div>
+                    <div class="preview-column"><span data-i18n="preview.drafts">En proceso</span><div class="preview-card"><i></i><strong data-i18n="preview.draft">Tu borrador</strong><small data-i18n="preview.draftDetail">Crea con tu voz</small></div></div>
+                    <div class="preview-column"><span data-i18n="preview.planned">Planificado</span><div class="preview-card"><i></i><strong data-i18n="preview.plan">Próximo contenido</strong><small data-i18n="preview.planDetail">Organiza tu trabajo</small></div></div>
+                  </div>
+                </div>
               </div>
             </div>
+            <div class="floating floating-network"><span class="icon network-icon">◎</span> Blend Network</div>
+            <div class="floating floating-ai"><span class="icon">✦</span><span data-i18n="preview.assistant">Asistente de escritura con IA</span></div>
           </div>
-          <div class="pt-6">
-            <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
-              <div class="-mt-6">
-                <span class="inline-flex items-center justify-center p-3 bg-indigo-500 rounded-md shadow-lg">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                    <circle cx="9" cy="7" r="4" />
-                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                  </svg>
-                </span>
-                <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">Human Creators (Fidelity)</h3>
-                <p class="mt-5 text-base text-gray-500">Browse a curated marketplace of real creators filtered by
-                  niche, audience, and style, then manage briefs and approvals in one place.</p>
-                <ul class="mt-5 space-y-3">
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Smart creator matching</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Content review &amp; approvals</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Performance analytics</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Creator features -->
-        <div id="features-creator" class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 hidden">
-          <div class="pt-6">
-            <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
-              <div class="-mt-6">
-                <span class="inline-flex items-center justify-center p-3 bg-indigo-500 rounded-md shadow-lg">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8" />
-                    <path d="m21 21-4.3-4.3" />
-                  </svg>
-                </span>
-                <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">Find campaigns that fit</h3>
-                <p class="mt-5 text-base text-gray-500">No more cold DMs or hunting for brand deals. Blend matches
-                  you with campaigns that fit your niche, audience, and style.</p>
-                <ul class="mt-5 space-y-3">
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Matched to your niche</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Fair, suggested pricing per video</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Payouts &amp; taxes handled</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="pt-6">
-            <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
-              <div class="-mt-6">
-                <span class="inline-flex items-center justify-center p-3 bg-indigo-500 rounded-md shadow-lg">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="12" x2="12" y1="2" y2="22" />
-                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                  </svg>
-                </span>
-                <h3 class="mt-8 text-lg font-medium text-gray-900 tracking-tight">Earn royalties on your likeness</h3>
-                <p class="mt-5 text-base text-gray-500">License your image to power AI avatars and earn royalties
-                  every time it's used, all under clear licensing contracts you control.</p>
-                <ul class="mt-5 space-y-3">
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Passive royalty income</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">Transparent licensing contracts</span></li>
-                  <li class="flex items-center"><span class="text-green-400 mr-2">✔</span><span
-                      class="text-gray-600">You stay in control of usage</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
+          <p class="preview-note" data-i18n="preview.note">Vista ilustrativa de Blend Studio.</p>
         </div>
       </div>
     </section>
 
-    <!-- Story -->
-    <section id="story" class="py-20 bg-white">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center">
-          <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">The Blend journey</h2>
-          <p class="mt-1 text-3xl font-extrabold text-gray-900 sm:text-4xl sm:tracking-tight">
-            Two sides, one journey
-          </p>
-          <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-500">
-            Blend works for the brand behind the campaign and the creator in front of the camera.
-            Here's what the journey looks like for each.
-          </p>
+    <section id="empezar" class="section section-card-bg">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="paths.eyebrow">Hecho para tu camino</p>
+          <h2 data-i18n="paths.title">Elige cómo empezar</h2>
+          <p data-i18n="paths.subtitle">Ya sea que crees de forma independiente o trabajes con un equipo, empieza por el espacio que necesitas.</p>
         </div>
-
-        <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-
-          <!-- Company journey -->
-          <div>
-            <div class="flex items-center mb-8">
-              <span
-                class="inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-indigo-100 text-indigo-700">For
-                companies</span>
-            </div>
-            <div class="space-y-8">
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">1
-                  </div>
-                  <div class="w-px flex-1 bg-indigo-100 mt-2"></div>
-                </div>
-                <div class="pb-1">
-                  <h3 class="text-lg font-bold text-gray-900">Launch fast with AI</h3>
-                  <p class="mt-2 text-gray-600">You have a great product but no time to wait. Spin up AI avatars and
-                    launch short, scripted videos in minutes, in every language your market speaks.</p>
-                </div>
-              </div>
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">2
-                  </div>
-                  <div class="w-px flex-1 bg-indigo-100 mt-2"></div>
-                </div>
-                <div class="pb-1">
-                  <h3 class="text-lg font-bold text-gray-900">Learn what resonates</h3>
-                  <p class="mt-2 text-gray-600">A/B test hooks, angles, and offers at scale. Analytics show which
-                    message makes people stop scrolling, so you stop guessing and double down on what converts.</p>
-                </div>
-              </div>
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">3
-                  </div>
-                  <div class="w-px flex-1 bg-indigo-100 mt-2"></div>
-                </div>
-                <div class="pb-1">
-                  <h3 class="text-lg font-bold text-gray-900">Turn virality into loyalty</h3>
-                  <p class="mt-2 text-gray-600">With a winning message in hand, bring in real human creators who fit
-                    your niche. Their authentic voice turns a spark of attention into a community that trusts you.</p>
-                </div>
-              </div>
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold">★
-                  </div>
-                </div>
-                <div>
-                  <h3 class="text-lg font-bold text-gray-900">Grow on your own terms</h3>
-                  <p class="mt-2 text-gray-600">AI for reach, humans for trust, all from one platform. You scale like
-                    a big brand, your way.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Creator journey -->
-          <div>
-            <div class="flex items-center mb-8">
-              <span
-                class="inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-green-100 text-green-700">For
-                creators</span>
-            </div>
-            <div class="space-y-8">
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold">1
-                  </div>
-                  <div class="w-px flex-1 bg-green-100 mt-2"></div>
-                </div>
-                <div class="pb-1">
-                  <h3 class="text-lg font-bold text-gray-900">Stop hunting for campaigns</h3>
-                  <p class="mt-2 text-gray-600">Finding brand deals is hard and the cold outreach never ends. Blend
-                    matches you with campaigns that actually fit your niche, audience, and style.</p>
-                </div>
-              </div>
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold">2
-                  </div>
-                  <div class="w-px flex-1 bg-green-100 mt-2"></div>
-                </div>
-                <div class="pb-1">
-                  <h3 class="text-lg font-bold text-gray-900">Never guess your rate again</h3>
-                  <p class="mt-2 text-gray-600">Not sure what to charge per video? Blend suggests fair pricing based on
-                    real market data, and handles payouts and taxes so you get paid without the headache.</p>
-                </div>
-              </div>
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold">3
-                  </div>
-                  <div class="w-px flex-1 bg-green-100 mt-2"></div>
-                </div>
-                <div class="pb-1">
-                  <h3 class="text-lg font-bold text-gray-900">Earn royalties on your likeness</h3>
-                  <p class="mt-2 text-gray-600">License your image to power AI avatars and earn royalties every time
-                    it's used, under clear licensing contracts that keep you in control of how and where it appears.</p>
-                </div>
-              </div>
-              <div class="flex gap-5">
-                <div class="flex-shrink-0 flex flex-col items-center">
-                  <div
-                    class="h-10 w-10 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">★
-                  </div>
-                </div>
-                <div>
-                  <h3 class="text-lg font-bold text-gray-900">Build income that scales</h3>
-                  <p class="mt-2 text-gray-600">Active work from campaigns plus passive royalties from your avatar.
-                    Your face keeps earning even when you're off the clock.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="mt-16 text-center">
-          <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-            class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700">
-            Start your journey
-          </a>
+        <div class="two-columns paths">
+          <article class="card path-card">
+            <span class="icon icon-large">✦</span>
+            <p class="eyebrow" data-i18n="paths.creatorLabel">Para creadores</p>
+            <h3 data-i18n="paths.creatorTitle">Dale forma a tus ideas</h3>
+            <p data-i18n="paths.creatorText">Construye tu marca personal y dale a tu contenido un espacio para crecer.</p>
+            <ul class="check-list">
+              <li data-i18n="paths.creator1">Define tu marca, audiencia y voz</li>
+              <li data-i18n="paths.creator2">Planifica, escribe y organiza tu contenido</li>
+              <li data-i18n="paths.creator3">Registra tus resultados y sigue tu progreso</li>
+            </ul>
+            <a class="button button-primary" href="./para-creadores/"><span data-i18n="paths.creatorDetails">Conocer para creadores</span> <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="card path-card network">
+            <span class="icon icon-large">◎</span>
+            <p class="eyebrow" data-i18n="paths.companyLabel">Para empresas</p>
+            <h3 data-i18n="paths.companyTitle">Dale vida a tu marca</h3>
+            <p data-i18n="paths.companyText">Dale a tu marca un espacio para trabajar una estrategia de contenido más consistente.</p>
+            <ul class="check-list">
+              <li data-i18n="paths.company1">Construye el perfil de marca de tu empresa</li>
+              <li data-i18n="paths.company2">Planifica y crea contenido para tu empresa</li>
+              <li data-i18n="paths.company3">Conecta con creadores en Network más adelante</li>
+            </ul>
+            <a class="button button-primary" href="./para-empresas/"><span data-i18n="paths.companyDetails">Conocer para empresas</span> <span aria-hidden="true">→</span></a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Dual Mode -->
-    <section id="how-it-works" class="py-16 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center">
-          <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Dual Mode Platform</h2>
-          <p class="mt-1 text-4xl font-extrabold text-gray-900 sm:text-5xl sm:tracking-tight">One platform, two powerful
-            modes</p>
+    <section id="productos" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="products.eyebrow">Dos productos, una visión</p>
+          <h2 data-i18n="products.title">Más espacio para lo que creas</h2>
+          <p data-i18n="products.subtitle">Tu marca y tu contenido son el punto de partida. El siguiente paso es acercar a creadores y empresas.</p>
         </div>
-        <div class="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
-          <!-- Company Mode -->
-          <div class="border border-gray-200 rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow duration-300">
-            <div class="flex items-center mb-4">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" class="text-indigo-600 mr-3"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round">
-                <line x1="12" x2="12" y1="20" y2="10" />
-                <line x1="18" x2="18" y1="20" y2="4" />
-                <line x1="6" x2="6" y1="20" y2="16" />
-              </svg>
-              <h3 class="text-2xl font-bold text-gray-900">Company Mode</h3>
-            </div>
-            <ul class="space-y-3 mb-8">
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Campaign builder with
-                  goals, briefs, and budgets</span></li>
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Smart matching algorithm
-                  for creators or avatars</span></li>
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Content review &amp;
-                  approval pipeline</span></li>
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Analytics dashboard with
-                  performance metrics</span></li>
-            </ul>
-            <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-              class="flex items-center font-medium text-indigo-600 hover:text-indigo-500">Join Now
-              <svg xmlns="http://www.w3.org/2000/svg" class="ml-1 h-4 w-4" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </a>
-          </div>
-          <!-- Creator Mode -->
-          <div class="border border-gray-200 rounded-lg p-8 shadow-sm hover:shadow-md transition-shadow duration-300">
-            <div class="flex items-center mb-4">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" class="text-indigo-600 mr-3"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round">
-                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
-                <polyline points="16 7 22 7 22 13" />
-              </svg>
-              <h3 class="text-2xl font-bold text-gray-900">Creator Mode</h3>
-            </div>
-            <ul class="space-y-3 mb-8">
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Discover brands &amp;
-                  campaigns matching your style</span></li>
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Tax automation &amp;
-                  payout management</span></li>
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Analytics dashboard
-                  showing income &amp; performance</span></li>
-              <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><span>Creator Academy with
-                  masterclasses</span></li>
-            </ul>
-            <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-              class="flex items-center font-medium text-indigo-600 hover:text-indigo-500">Join Now
-              <svg xmlns="http://www.w3.org/2000/svg" class="ml-1 h-4 w-4" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </a>
-          </div>
+        <div class="two-columns">
+          <article class="card product-card"><span class="icon">▤</span><h3>Blend Studio</h3><p data-i18n="products.studio">Desarrolla tu marca, explora ideas, crea con ayuda de IA, planifica contenido y registra sus resultados en un solo espacio.</p></article>
+          <article class="card product-card network"><div class="card-top"><span class="icon">◎</span><span class="badge" data-i18n="products.soon">En desarrollo</span></div><h3>Blend Network</h3><p data-i18n="products.network">Estamos construyendo un espacio para que creadores y empresas descubran oportunidades y trabajen juntos en campañas.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials -->
-    <div class="bg-gray-50 py-16">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center">
-          <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Testimonials</h2>
-          <p class="mt-1 text-4xl font-extrabold text-gray-900 sm:text-5xl sm:tracking-tight">Trusted by brands and
-            creators</p>
-        </div>
-        <div class="mt-12 grid gap-8 md:grid-cols-3">
-          <div class="bg-white p-6 rounded-lg shadow">
-            <div class="flex items-center mb-4">
-              <div class="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center"><span
-                  class="text-indigo-800 font-bold">AB</span></div>
-              <div class="ml-4">
-                <h4 class="font-medium">Alex Brown</h4>
-                <p class="text-sm text-gray-500">Marketing Director, TechCo</p>
-              </div>
-            </div>
-            <p class="text-gray-600">"Blend has transformed our UGC strategy. We've seen a 40% increase in engagement
-              since using both human creators and AI avatars for our campaigns."</p>
-          </div>
-          <div class="bg-white p-6 rounded-lg shadow">
-            <div class="flex items-center mb-4">
-              <div class="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center"><span
-                  class="text-indigo-800 font-bold">JL</span></div>
-              <div class="ml-4">
-                <h4 class="font-medium">Jamie Lee</h4>
-                <p class="text-sm text-gray-500">UGC Creator</p>
-              </div>
-            </div>
-            <p class="text-gray-600">"As a creator, Blend has simplified my workflow. I can find brands that match my
-              style, and the tax automation has saved me countless hours."</p>
-          </div>
-          <div class="bg-white p-6 rounded-lg shadow">
-            <div class="flex items-center mb-4">
-              <div class="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center"><span
-                  class="text-indigo-800 font-bold">RK</span></div>
-              <div class="ml-4">
-                <h4 class="font-medium">Rachel Kim</h4>
-                <p class="text-sm text-gray-500">CMO, FashionBrand</p>
-              </div>
-            </div>
-            <p class="text-gray-600">"The AI avatar feature has allowed us to scale our content production for
-              international markets without the logistics nightmare."</p>
-          </div>
-        </div>
+    <section class="closing section-card-bg">
+      <div class="container closing-inner">
+        <div><h2 data-i18n="cta.title">Tu próxima idea empieza aquí.</h2><p data-i18n="cta.text">Conversemos sobre el futuro de Blend.</p></div>
+        <a class="button button-primary" href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener noreferrer"><span data-i18n="nav.contact">Agendar conversación</span> <span aria-hidden="true">→</span></a>
       </div>
-    </div>
-
-    <!-- Waitlist / CTA -->
-    <div id="waitlist" class="bg-indigo-700">
-      <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
-        <div class="lg:flex lg:items-center lg:justify-between">
-          <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            <span class="block">Ready to transform your UGC strategy?</span>
-            <span class="block text-indigo-200">Book a call and we'll walk you through Blend.</span>
-          </h2>
-          <div class="mt-8 lg:mt-0 lg:flex-shrink-0">
-            <a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-              class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-indigo-50">
-              Book a call
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="bg-gray-800">
-      <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
-        <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
-          <div>
-            <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Solutions</h3>
-            <ul class="mt-4 space-y-4">
-              <li><a href="#features" class="text-base text-gray-300 hover:text-white">For Companies</a></li>
-              <li><a href="#features" class="text-base text-gray-300 hover:text-white">For Creators</a></li>
-              <li><a href="#features" class="text-base text-gray-300 hover:text-white">AI Avatars</a></li>
-              <li><a href="#features" class="text-base text-gray-300 hover:text-white">Human UGC</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Support</h3>
-            <ul class="mt-4 space-y-4">
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Help Center</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Documentation</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">API Status</a></li>
-              <li><a href="https://calendar.app.google/dJRzKsXhBFdCgbzZ6" target="_blank" rel="noopener"
-                  class="text-base text-gray-300 hover:text-white">Contact Us</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Company</h3>
-            <ul class="mt-4 space-y-4">
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">About</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Blog</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Careers</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Press</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Legal</h3>
-            <ul class="mt-4 space-y-4">
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Privacy</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Terms</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Cookie Policy</a></li>
-              <li><a href="#" class="text-base text-gray-300 hover:text-white">Licensing</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="mt-12 border-t border-gray-700 pt-8">
-          <p class="text-base text-gray-400 xl:text-center">&copy; 2026 Blend, Inc. All rights reserved.</p>
-        </div>
-      </div>
-    </footer>
-
-  </div>
-
-  <script>
-    // Toggle between company and creator feature sets.
-    function showAudience(which) {
-      var company = document.getElementById('features-company');
-      var creator = document.getElementById('features-creator');
-      var tabCompany = document.getElementById('tab-company');
-      var tabCreator = document.getElementById('tab-creator');
-      var active = 'bg-white text-indigo-700 shadow';
-      var inactive = 'text-gray-600 hover:text-gray-900';
-      var isCompany = which === 'company';
-      company.classList.toggle('hidden', !isCompany);
-      creator.classList.toggle('hidden', isCompany);
-      tabCompany.className = 'px-5 py-2 text-sm font-medium rounded-md ' + (isCompany ? active : inactive);
-      tabCreator.className = 'px-5 py-2 text-sm font-medium rounded-md ' + (isCompany ? inactive : active);
-    }
-  </script>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span><strong>Blend.</strong> <span data-i18n="footer.tagline">Crea con inteligencia. Crece con autenticidad.</span></span><span>© 2026 Blend. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span></div></footer>
 </body>
-
 </html>
